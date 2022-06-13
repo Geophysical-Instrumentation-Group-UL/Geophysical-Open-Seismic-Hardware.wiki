@@ -1,4 +1,4 @@
-![GiGUL](https://github.com/armercier/Open-seismic/blob/main/GIGul.png)
+![GiGUL](https://github.com/armercier/Open-seismic-electrical-design/blob/main/media/GIGul.png)
 
 # Welcome to the Open-seismic wiki!
 In this wiki page you will find details about the Open-seismic project goals, design guidelines and current stage of developement. The details about the librairy used in the projects can be found in the [command](https://github.com/armercier/Open-seismic/wiki/command-librairy) and [ad7768](https://github.com/armercier/Open-seismic/wiki/ad7768-librairy) pages.
@@ -12,7 +12,7 @@ In this wiki page you will find details about the Open-seismic project goals, de
 - THVD8000 Frequency modulated RS-485
 - Teensy 4.0 MC
 
-![Scheme](https://github.com/armercier/Open-seismic/blob/main/schema_avec_communication.png)
+![Scheme](https://github.com/armercier/Open-seismic-electrical-design/blob/main/media/schema_avec_communication_github%20(1).png)
 
 There are multiple Workers (capsule) but only one master uphole.
 
@@ -22,7 +22,7 @@ This basic software is the first prototype of the control software. Only the ess
 - Ease of use and high-level function to operate the system [main.py and mainMaster]
 - High-speed acquisition of seismic signal from the ADC (32 kHz) [mainSlave]
 
-![software scheme](https://github.com/armercier/Open-seismic/blob/main/software.png)
+![Software](https://github.com/armercier/Open-seismic-electrical-design/blob/main/media/software.png)
 
 # Principal elements in master scripts:
 
